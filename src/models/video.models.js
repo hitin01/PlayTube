@@ -1,6 +1,5 @@
-import mongoose from "mongoose"
+import mongoose, { Schema } from "mongoose"
 import mongooseAggregatePaginate from "mongoose-aggregate-paginate"
-import { User } from "./user.models"
 
 const videoSchema = new Schema(
     {
@@ -44,4 +43,6 @@ const videoSchema = new Schema(
 )
 
 
-export const Video = mongoose.model("video", videoSchema)
+videoSchema.plugin(mongooseAggregatePaginate)
+
+export const Video = mongoose.model("Video", videoSchema)

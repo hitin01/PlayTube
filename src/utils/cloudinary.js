@@ -1,5 +1,4 @@
 import { v2 as cloudinary } from "cloudinary";
-import constants from "constants";
 import fs from "fs";  //file upload
 
 
